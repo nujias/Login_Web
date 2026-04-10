@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>20260407 수업</title>
+        <style>
+            h1 {
+                color:black;
+                text-align: center;
+            }
+            body {
+                background-color: darkgray;
+            }
+            .p_back {
+                text-align:center; line-height:30px;margin-top: -50px; background-color:#2c2c2c;color:white;
+            }
+            .p_back2 {
+                font-size:20px;
+                font-weight:bold;
+                color:blue;
+            }
+            ul {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                max-width: 300px;
+                margin: auto;
+            }
+            ul li {
+                width: 100px;
+            }
+            .id_title {
+                width:200px!important;
+            }
+
+            .tooltip {
+                position: relative;
+                display: inline-block;
+                border-bottom: 1px dotted black; /* Add dots under the hoverable text */
+                cursor: pointer;
+            }
+
+                /* Tooltip text */
+            .tooltiptext {
+                visibility: hidden; /* Hidden by default */
+                width: 130px;
+                background-color: gray;
+                color: #ffffff;
+                text-align: center;
+                padding: 5px 0;
+                border-radius: 6px;
+                position: absolute;
+                box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+                z-index: 1;
+            }
+
+                /* Show the tooltip text on hover */
+            .tooltip:hover .tooltiptext {
+                visibility: visible;
+            }
+            .id_title:hover .tooltiptext {
+                visibility: visible;
+            }
+            .cnter {
+                text-align: center;
+                list-style: none;
+                padding: 0;
+            }
+
+        </style>
+    </head>
+
+
+    <body>
+        <h1>LOGIN</h1>
+         <br>
+        <p class="p_back">login하려면 &nbsp;아이디 &nbsp;패스워드를 &nbsp;넣으세요<br> &gt; <b><a href="https://www.syu.ac.kr">삼육대학교</a></b></p>
+        <br>
+        <div class="cnter"> 로그인하려면 &nbsp;아이디 &nbsp;패스워드를 &nbsp;넣으세요 </div>
+        <ul class="cnter">
+            <li class="id_title" style="width: 150px !important;">
+                아이디
+                <span class="tooltiptext">아이디는 학번으로 입력하십시오</span>
+            </li>
+            <li class = "tooltip" style="cursor: zoom-in; width: 150px !important;">
+                패스워드
+                <span class="tooltiptext">패스워드는 대문자 소문자를 조합해서 입력하세요</span>
+            </li> 
+            <li style="width: 150px;"><input type="text" name="userID" id="userID" style="width: 130px !important;"></li>
+            <li style="width: 150px;"><input type="password" name="userPW" id="userPW" style="width: 130px !important;"></li>
+            
+        </ul>
+       <!--<p class="p_back2">& 엠퍼센트 ; 세미콜론</p> -->
+        </body>
+</html>
